@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "563746175297",
+    "project_id": "ngo-app-503e7",
+    "storage_bucket": "ngo-app-503e7.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:563746175297:android:60b923753de9768a2409c0",
+        "android_client_info": {
+          "package_name": "com.example.ngo_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCdoLRrRN5k1yKKcXkpZjmpvniA33mtfgg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

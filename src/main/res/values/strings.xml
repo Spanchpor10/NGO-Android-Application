@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">DoGooder</string>
+    <string name="title_home">Home</string>
+    <string name="title_dashboard">View\nCampaigns</string>
+    <string name="title_notifications">My\ndonations</string>
+    <string name="title_campaign">Add\nCampaign</string>
+    <string name="title_profile">My\nProfile</string>
+
+</resources>
